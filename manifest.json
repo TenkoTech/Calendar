@@ -1,0 +1,114 @@
+{
+  "id": "tenko.workspace.calendar",
+  "name": "Calendar",
+  "version": "0.20.0",
+  "description": "Arrange the calendar and library, set event defaults and choose the first day of new calendars.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "workspace": {
+      "widget": "view",
+      "surface": "calendar",
+      "sources": [
+        "tasks",
+        "metadata"
+      ]
+    },
+    "widgets": [
+      {
+        "id": "view",
+        "label": "Calendar",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ],
+        "size": {
+          "width": 670,
+          "height": 500
+        }
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "editor-view",
+          "type": "select",
+          "label": "Calendar editor",
+          "description": "Standard is Tenko's own Calendar editor. Agenda first shows Agenda, Month and Week views, the sidebar's Schedule above Undated with no mini month, and event times and status. A personal copy can rearrange the views, sidebar, event lines and library.",
+          "default": "standard",
+          "options": [
+            {
+              "value": "standard",
+              "label": "Standard"
+            },
+            {
+              "value": "agenda",
+              "label": "Agenda first"
+            }
+          ]
+        },
+        {
+          "id": "start-hour",
+          "type": "number",
+          "label": "Default start hour for timed drafts (24-hour clock)",
+          "default": 9,
+          "min": 0,
+          "max": 19,
+          "integer": true,
+          "step": 1
+        },
+        {
+          "id": "event-minutes",
+          "type": "number",
+          "label": "Suggested event length (minutes)",
+          "default": 60,
+          "min": 5,
+          "max": 240,
+          "integer": true,
+          "step": 5
+        },
+        {
+          "id": "new-document",
+          "type": "select",
+          "label": "First day of new calendars",
+          "default": "standard",
+          "options": [
+            {
+              "value": "standard",
+              "label": "Standard (Sunday)"
+            },
+            {
+              "value": "mon",
+              "label": "Monday"
+            },
+            {
+              "value": "sun",
+              "label": "Sunday"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "calendar",
+      "description": "Review the calendar, find work for a date or plan tasks in a week or month view.",
+      "keywords": [
+        "calendar",
+        "calendar agenda",
+        "week view",
+        "month view",
+        "calendar grid",
+        "unscheduled work"
+      ],
+      "domains": [
+        "tasks",
+        "navigation"
+      ]
+    }
+  }
+}
