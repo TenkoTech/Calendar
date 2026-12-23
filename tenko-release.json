@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.workspace.calendar",
-  "tag": "v0.20.0",
+  "tag": "v0.20.1",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2244,
-      "sha256": "61137b7d54a79cba63f97d8d0acf6e80c085fd46d1e60ea7d15c1a753597211e"
+      "sha256": "f2120a36a6066b9ca3ccee51763ec1e9b6a5194b8e2a8ae3fd08526c1feba7d6"
     },
     {
       "path": "manifest.json",
-      "bytes": 2885,
-      "sha256": "c5e46a0155279fd06f4bb44b880dfe92104b068776f8ef3ebb6b8c1d3ccdb27d"
+      "bytes": 3110,
+      "sha256": "e32c9aec77af7a8ff89c2628038c8707656991e05483b2414d4e40614d0d331b"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -61,14 +61,14 @@
   ],
   "assets": [
     {
-      "path": "7bb95081e4e18c1a08b90fb7c4d8071b491c439428f47bb7b32476f4935e931c.json",
-      "bytes": 63653,
-      "sha256": "7bb95081e4e18c1a08b90fb7c4d8071b491c439428f47bb7b32476f4935e931c"
+      "path": "08d6a195279db3f7576d00453730858c54fb826d0e57e5add5981f4096577850.json",
+      "bytes": 63916,
+      "sha256": "08d6a195279db3f7576d00453730858c54fb826d0e57e5add5981f4096577850"
     },
     {
-      "path": "tenko.workspace.calendar-0.20.0.tar.gz",
-      "bytes": 91158,
-      "sha256": "37ee96631ddcd765b89e8ff3967ef28fa0c2fb2753b79e1c4942cb9924a37b2f"
+      "path": "tenko.workspace.calendar-0.20.1.tar.gz",
+      "bytes": 91290,
+      "sha256": "86bac848f445fc9545d704eb3cc844b2d93db879876ef2c0b39cd7155d1a5c9f"
     }
   ]
 }

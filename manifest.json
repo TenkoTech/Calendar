@@ -1,9 +1,25 @@
 {
   "id": "tenko.workspace.calendar",
   "name": "Calendar",
-  "version": "0.20.0",
+  "version": "0.20.1",
   "description": "Arrange the calendar and library, set event defaults and choose the first day of new calendars.",
   "runtime": "wasm",
+  "activation": {
+    "fileExtensions": [
+      ".calendar"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "document"
+    ],
+    "optional": [
+      "tasks",
+      "metadata",
+      "history"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
